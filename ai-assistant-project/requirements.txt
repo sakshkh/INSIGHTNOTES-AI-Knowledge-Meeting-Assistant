@@ -1,0 +1,11 @@
+Faster-Whisper
+Hugging Face Transformers
+LangChain
+google-gemini
+huggingface-hub
+numpy
+pandas
+flask
+python-dotenv
+faiss-cpu
+requests
